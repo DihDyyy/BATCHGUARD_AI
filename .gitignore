@@ -1,0 +1,45 @@
+# Python environments & caches
+.venv/
+.venv_ml/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Frontend dependencies & builds
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+
+# Secrets & local environment files
+.env
+.env.local
+configs/.env
+
+# Local databases & logs
+*.db
+*.sqlite
+*.sqlite3
+logs/
+backend/logs/
+*.log
+
+# Large datasets & training artifacts (never commit to Host source tree)
+data/
+datasets/
+training_runs/
+models/**/*.joblib
+models/**/*.pkl
+models/**/*.bin
+!models/registry.json
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.tmp

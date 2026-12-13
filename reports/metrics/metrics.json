@@ -1,0 +1,162 @@
+{
+  "evaluated_at": "2026-12-13T15:19:07.983919+00:00",
+  "random_seed": 42,
+  "dataset_splits": {
+    "train": 343,
+    "validation": 74,
+    "test": 74
+  },
+  "models": [
+    {
+      "model_id": "svm_v1.0.0",
+      "model_name": "TF-IDF + Calibrated Linear SVM",
+      "model_type": "svm",
+      "version": "v1.0.0",
+      "input_mode": "raw_text_tfidf",
+      "feature_schema_version": "1.0.0",
+      "feature_schema_sha256": "01c4466687c21a33098358ea2e725a4fc48a768206b73c9e8c65e656654dd428",
+      "model_file": "model.joblib",
+      "sha256": "63d6f918032d463cf154b7d08a89932e177b0fc2a73c48af5453a0bfd6ec6a48",
+      "trained_at": "2026-12-13T15:18:49.822564+00:00",
+      "cv_best_f1": 0.9751,
+      "best_params": {
+        "clf__estimator__C": "2.0",
+        "tfidf__max_features": "2500",
+        "tfidf__ngram_range": "(2, 4)"
+      },
+      "validation_metrics": {
+        "accuracy": 0.9595,
+        "precision": 0.9655,
+        "recall": 0.9333,
+        "f1_score": 0.9492,
+        "roc_auc": 0.9864,
+        "false_positive_rate": 0.0227,
+        "confusion_matrix": {
+          "tn": 43,
+          "fp": 1,
+          "fn": 2,
+          "tp": 28
+        },
+        "training_time_seconds": 40.5338,
+        "inference_time_ms_per_sample": 1.4486
+      },
+      "test_metrics": {
+        "accuracy": 0.9459,
+        "precision": 0.9643,
+        "recall": 0.9,
+        "f1_score": 0.931,
+        "roc_auc": 0.9871,
+        "false_positive_rate": 0.0227,
+        "confusion_matrix": {
+          "tn": 43,
+          "fp": 1,
+          "fn": 3,
+          "tp": 27
+        },
+        "training_time_seconds": 40.5338,
+        "inference_time_ms_per_sample": 0.8969
+      }
+    },
+    {
+      "model_id": "random_forest_v1.0.0",
+      "model_name": "Random Forest Classifier",
+      "model_type": "random_forest",
+      "version": "v1.0.0",
+      "input_mode": "feature_vector",
+      "feature_schema_version": "1.0.0",
+      "feature_schema_sha256": "01c4466687c21a33098358ea2e725a4fc48a768206b73c9e8c65e656654dd428",
+      "model_file": "model.joblib",
+      "sha256": "235647c8afbd03fca7993fbe38cf34e9d8e8ac13f102f727c631e4f506fc71e8",
+      "trained_at": "2026-12-13T15:19:04.595294+00:00",
+      "cv_best_f1": 0.9091,
+      "best_params": {
+        "max_depth": "None",
+        "min_samples_leaf": "1",
+        "n_estimators": "150"
+      },
+      "validation_metrics": {
+        "accuracy": 0.9054,
+        "precision": 0.96,
+        "recall": 0.8,
+        "f1_score": 0.8727,
+        "roc_auc": 0.9564,
+        "false_positive_rate": 0.0227,
+        "confusion_matrix": {
+          "tn": 43,
+          "fp": 1,
+          "fn": 6,
+          "tp": 24
+        },
+        "training_time_seconds": 14.7205,
+        "inference_time_ms_per_sample": 0.0393
+      },
+      "test_metrics": {
+        "accuracy": 0.9054,
+        "precision": 0.871,
+        "recall": 0.9,
+        "f1_score": 0.8852,
+        "roc_auc": 0.9473,
+        "false_positive_rate": 0.0909,
+        "confusion_matrix": {
+          "tn": 40,
+          "fp": 4,
+          "fn": 3,
+          "tp": 27
+        },
+        "training_time_seconds": 14.7205,
+        "inference_time_ms_per_sample": 0.037
+      }
+    },
+    {
+      "model_id": "lightgbm_v1.0.0",
+      "model_name": "LightGBM Classifier",
+      "model_type": "lightgbm",
+      "version": "v1.0.0",
+      "input_mode": "feature_vector",
+      "feature_schema_version": "1.0.0",
+      "feature_schema_sha256": "01c4466687c21a33098358ea2e725a4fc48a768206b73c9e8c65e656654dd428",
+      "model_file": "model.joblib",
+      "sha256": "6a11b13790193d36f38e9f37fc70456c32a1cd31dd5e4bf8bfbd60ee4a9d96eb",
+      "trained_at": "2026-12-13T15:19:07.547149+00:00",
+      "cv_best_f1": 0.9394,
+      "best_params": {
+        "learning_rate": "0.1",
+        "max_depth": "6",
+        "n_estimators": "200",
+        "num_leaves": "15"
+      },
+      "validation_metrics": {
+        "accuracy": 0.8919,
+        "precision": 0.9231,
+        "recall": 0.8,
+        "f1_score": 0.8571,
+        "roc_auc": 0.9598,
+        "false_positive_rate": 0.0455,
+        "confusion_matrix": {
+          "tn": 42,
+          "fp": 2,
+          "fn": 6,
+          "tp": 24
+        },
+        "training_time_seconds": 2.9286,
+        "inference_time_ms_per_sample": 0.0175
+      },
+      "test_metrics": {
+        "accuracy": 0.8649,
+        "precision": 0.8125,
+        "recall": 0.8667,
+        "f1_score": 0.8387,
+        "roc_auc": 0.9136,
+        "false_positive_rate": 0.1364,
+        "confusion_matrix": {
+          "tn": 38,
+          "fp": 6,
+          "fn": 4,
+          "tp": 26
+        },
+        "training_time_seconds": 2.9286,
+        "inference_time_ms_per_sample": 0.0153
+      }
+    }
+  ]
+}

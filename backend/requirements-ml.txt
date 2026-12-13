@@ -1,0 +1,11 @@
+# BatchGuard AI - Machine Learning & Experimentation Requirements (VMware Guest / Python 3.11)
+# Also used for ML inference dependencies when deploying trained models.
+-r requirements.txt
+
+scikit-learn==1.5.2
+lightgbm==4.5.0
+pandas==2.2.3
+numpy==1.26.4
+joblib==1.4.2
+matplotlib==3.9.3
+seaborn==0.13.2

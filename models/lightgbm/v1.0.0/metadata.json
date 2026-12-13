@@ -1,0 +1,51 @@
+{
+  "model_id": "lightgbm_v1.0.0",
+  "model_name": "LightGBM Classifier",
+  "model_type": "lightgbm",
+  "version": "v1.0.0",
+  "input_mode": "feature_vector",
+  "feature_schema_version": "1.0.0",
+  "feature_schema_sha256": "01c4466687c21a33098358ea2e725a4fc48a768206b73c9e8c65e656654dd428",
+  "model_file": "model.joblib",
+  "sha256": "6a11b13790193d36f38e9f37fc70456c32a1cd31dd5e4bf8bfbd60ee4a9d96eb",
+  "trained_at": "2026-12-13T15:19:07.547149+00:00",
+  "cv_best_f1": 0.9394,
+  "best_params": {
+    "learning_rate": "0.1",
+    "max_depth": "6",
+    "n_estimators": "200",
+    "num_leaves": "15"
+  },
+  "validation_metrics": {
+    "accuracy": 0.8919,
+    "precision": 0.9231,
+    "recall": 0.8,
+    "f1_score": 0.8571,
+    "roc_auc": 0.9598,
+    "false_positive_rate": 0.0455,
+    "confusion_matrix": {
+      "tn": 42,
+      "fp": 2,
+      "fn": 6,
+      "tp": 24
+    },
+    "training_time_seconds": 2.9286,
+    "inference_time_ms_per_sample": 0.0175
+  },
+  "test_metrics": {
+    "accuracy": 0.8649,
+    "precision": 0.8125,
+    "recall": 0.8667,
+    "f1_score": 0.8387,
+    "roc_auc": 0.9136,
+    "false_positive_rate": 0.1364,
+    "confusion_matrix": {
+      "tn": 38,
+      "fp": 6,
+      "fn": 4,
+      "tp": 26
+    },
+    "training_time_seconds": 2.9286,
+    "inference_time_ms_per_sample": 0.0153
+  }
+}

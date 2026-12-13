@@ -1,0 +1,37 @@
+{
+    "schema_version":  "1.0.0",
+    "active_model_id":  "svm_v1.0.0",
+    "updated_at":  "2026-12-13T15:50:00.9078613Z",
+    "models":  [
+                   {
+                       "model_id":  "lightgbm_v1.0.0",
+                       "model_name":  "LightGBM Classifier",
+                       "model_type":  "lightgbm",
+                       "version":  "v1.0.0",
+                       "feature_schema_version":  "1.0.0",
+                       "sha256":  "6a11b13790193d36f38e9f37fc70456c32a1cd31dd5e4bf8bfbd60ee4a9d96eb",
+                       "relative_path":  "lightgbm/v1.0.0/model.joblib",
+                       "synced_at":  "2026-12-13T15:50:00.8437754Z"
+                   },
+                   {
+                       "model_id":  "random_forest_v1.0.0",
+                       "model_name":  "Random Forest Classifier",
+                       "model_type":  "random_forest",
+                       "version":  "v1.0.0",
+                       "feature_schema_version":  "1.0.0",
+                       "sha256":  "235647c8afbd03fca7993fbe38cf34e9d8e8ac13f102f727c631e4f506fc71e8",
+                       "relative_path":  "random_forest/v1.0.0/model.joblib",
+                       "synced_at":  "2026-12-13T15:50:00.8822649Z"
+                   },
+                   {
+                       "model_id":  "svm_v1.0.0",
+                       "model_name":  "TF-IDF + Calibrated Linear SVM",
+                       "model_type":  "svm",
+                       "version":  "v1.0.0",
+                       "feature_schema_version":  "1.0.0",
+                       "sha256":  "63d6f918032d463cf154b7d08a89932e177b0fc2a73c48af5453a0bfd6ec6a48",
+                       "relative_path":  "svm/v1.0.0/model.joblib",
+                       "synced_at":  "2026-12-13T15:50:00.8963492Z"
+                   }
+               ]
+}

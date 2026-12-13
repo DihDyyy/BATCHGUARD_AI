@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0.0",
+  "schema_sha256": "01c4466687c21a33098358ea2e725a4fc48a768206b73c9e8c65e656654dd428",
+  "dimension": 46,
+  "groups": {
+    "command_frequency": [
+      "cmd_total_count",
+      "cmd_unique_count",
+      "cmd_powershell_count",
+      "cmd_cmd_count",
+      "cmd_reg_count",
+      "cmd_net_count",
+      "cmd_del_count",
+      "cmd_copy_move_count"
+    ],
+    "command_categories": [
+      "cat_powershell_findings",
+      "cat_network_findings",
+      "cat_persistence_findings",
+      "cat_defense_evasion_findings",
+      "cat_registry_findings",
+      "cat_process_exec_findings"
+    ],
+    "string_features": [
+      "char_count",
+      "shannon_entropy",
+      "base64_candidate_count",
+      "decoded_base64_count",
+      "suspicious_keyword_count",
+      "file_path_count"
+    ],
+    "url_ip_features": [
+      "url_count",
+      "ip_count",
+      "domain_count",
+      "registry_key_count"
+    ],
+    "obfuscation_features": [
+      "obf_detected",
+      "obf_score",
+      "caret_escape_count",
+      "var_slicing_count",
+      "var_substitution_count",
+      "quote_splitting_count",
+      "symbol_ratio"
+    ],
+    "script_structure_features": [
+      "total_lines",
+      "non_empty_lines",
+      "comment_ratio",
+      "label_count",
+      "env_vars_defined_count",
+      "uses_delayed_expansion",
+      "max_line_length"
+    ],
+    "behavior_features": [
+      "cat_file_ops_findings",
+      "cat_recon_findings",
+      "cat_credential_findings",
+      "correlation_count"
+    ],
+    "suspicious_pattern_features": [
+      "static_risk_score",
+      "high_severity_findings",
+      "critical_severity_findings",
+      "total_findings"
+    ]
+  },
+  "feature_names": [
+    "cmd_total_count",
+    "cmd_unique_count",
+    "cmd_powershell_count",
+    "cmd_cmd_count",
+    "cmd_reg_count",
+    "cmd_net_count",
+    "cmd_del_count",
+    "cmd_copy_move_count",
+    "cat_powershell_findings",
+    "cat_network_findings",
+    "cat_persistence_findings",
+    "cat_defense_evasion_findings",
+    "cat_registry_findings",
+    "cat_process_exec_findings",
+    "char_count",
+    "shannon_entropy",
+    "base64_candidate_count",
+    "decoded_base64_count",
+    "suspicious_keyword_count",
+    "file_path_count",
+    "url_count",
+    "ip_count",
+    "domain_count",
+    "registry_key_count",
+    "obf_detected",
+    "obf_score",
+    "caret_escape_count",
+    "var_slicing_count",
+    "var_substitution_count",
+    "quote_splitting_count",
+    "symbol_ratio",
+    "total_lines",
+    "non_empty_lines",
+    "comment_ratio",
+    "label_count",
+    "env_vars_defined_count",
+    "uses_delayed_expansion",
+    "max_line_length",
+    "cat_file_ops_findings",
+    "cat_recon_findings",
+    "cat_credential_findings",
+    "correlation_count",
+    "static_risk_score",
+    "high_severity_findings",
+    "critical_severity_findings",
+    "total_findings"
+  ]
+}

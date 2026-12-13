@@ -1,0 +1,84 @@
+{
+  "created_at": "2026-12-13T15:17:49.627815+00:00",
+  "random_seed": 42,
+  "feature_schema_version": "1.0.0",
+  "feature_dimension": 46,
+  "preprocessing_stats": {
+    "total_manifest": 579,
+    "excluded_unknown_label": 76,
+    "excluded_missing_file": 0,
+    "excluded_empty_or_encoding": 0,
+    "excluded_exact_dup": 0,
+    "excluded_near_dup_normalized": 12,
+    "feature_extraction_errors": 0
+  },
+  "total_supervised_samples": 491,
+  "label_distribution": {
+    "Benign": 293,
+    "Malicious": 198
+  },
+  "source_distribution": {
+    "npocmaka/batch.scripts": 120,
+    "tyler-macinnis/windows-batch-toolkit": 102,
+    "fkie-cad/windowsScripts": 71,
+    "SparkScratch-P/batch-virus": 32,
+    "thisisshubhamkumar/virus-creation-windows-.bat-files-": 32,
+    "HackWeiser360/VirusKingdom": 23,
+    "LemonSec/Redteam-batch-files": 15,
+    "rohitcoder/Virus-Store---batch-and-vbs-based-virus": 10,
+    "sachinl0har/BAT-v_1.8": 10,
+    "FALTOSPLOITER/Windows-BatchFileMalware": 10,
+    "anusthan12/Batch_Virus_Codes": 10,
+    "palahsu/Malware-Smog": 7,
+    "SoulSploit/Malware": 4,
+    "hugowalton27/semi-malicious-batch": 4,
+    "Cyrus-Majd/TNS32": 4,
+    "Euronymou5/errexux-malware": 4,
+    "Dhruv-Pindawala/Malicious-batch-files": 3,
+    "botcn/mean-bat-code": 3,
+    "Himanshuraj7/AutoShutDown-Malware": 2,
+    "DharkonSK/ADZP_20_Complex_Virus": 2,
+    "EliteMandy/Virus-Files": 2,
+    "lucasod3v/Fake_bsod": 2,
+    "sarahlato/dynamic-analysis-psyop": 1,
+    "ManuProducer/PHOBIA-Toolkit": 1,
+    "hevji/batchware": 1,
+    "aldasoqiaon-sketch/Solara-Destruction-": 1,
+    "CeebsQ/DDos-Test": 1,
+    "CeebsQ/PoliteHack": 1,
+    "Takaovi/BatchStealer": 1,
+    "2x0s/Malware-Dropper": 1,
+    "pankoza2-pl/Poncentran.exe-by-clxcq": 1,
+    "morpheuslord/prank.batchfile": 1,
+    "VarunBanka/trojan": 1,
+    "ivan-sincek/dns-exfiltrator": 1,
+    "Ghost-crypto-exe/HCRYPT-Ransomware": 1,
+    "BwRy/Prestige": 1,
+    "alexander695/Virus": 1,
+    "AdarshAddee/WindowsVirus": 1,
+    "Khanejo/Batch_script_viruses": 1,
+    "JonnyBanana/BatchMan-e-Robby": 1,
+    "DharkonSK/A2-Cryptor-Ransomware": 1
+  },
+  "splits": {
+    "train": {
+      "total": 343,
+      "Benign": 205,
+      "Malicious": 138
+    },
+    "validation": {
+      "total": 74,
+      "Benign": 44,
+      "Malicious": 30
+    },
+    "test": {
+      "total": 74,
+      "Benign": 44,
+      "Malicious": 30
+    }
+  },
+  "leakage_checks": {
+    "sha256_disjoint_across_splits": true,
+    "semantic_fingerprint_disjoint_across_splits": true
+  }
+}

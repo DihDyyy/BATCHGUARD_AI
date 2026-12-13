@@ -1,0 +1,55 @@
+# BatchGuard AI - Centralized Application Configuration
+# Non-sensitive defaults only. Secrets (API keys) MUST be provided via environment variables (.env).
+
+app:
+  name: "BatchGuard AI"
+  version: "0.1.0"
+  environment: "development"
+  api_prefix: "/api/v1"
+
+server:
+  host: "127.0.0.1"
+  port: 8000
+  cors_origins:
+    - "http://localhost:5173"
+    - "http://127.0.0.1:5173"
+
+security:
+  allowed_extensions:
+    - ".bat"
+    - ".cmd"
+  max_upload_size_bytes: 2097152  # 2 MB
+  analysis_timeout_seconds: 30
+  allowed_encodings:
+    - "utf-8"
+    - "utf-8-sig"
+    - "cp1252"
+    - "latin-1"
+  never_execute_uploaded_files: true
+
+database:
+  url: "sqlite:///./batchguard.db"
+
+models:
+  directory: "../models"
+  registry_file: "../models/registry.json"
+  feature_schema_version: "1.0.0"
+
+agent:
+  provider: "unconfigured"  # e.g., openai, anthropic, gemini, ollama, openai_compatible
+  model: ""
+  temperature: 0.0
+  max_iterations: 8
+  timeout_seconds: 60
+
+vmware:
+  host_project_dir: "E:\\BATCHGUARD_AI"
+  vm_root_dir: "C:\\BATCHGUARD_AI"
+  vm_project_dir: "C:\\BATCHGUARD_AI\\project"
+  default_shared_folder: "\\\\vmware-host\\Shared Folders\\BATCHGUARD_AI"
+
+logging:
+  level: "INFO"
+  file: "logs/batchguard_backend.log"
+  max_bytes: 5242880  # 5 MB
+  backup_count: 5
