@@ -172,11 +172,3 @@ BATCHGUARD_AI/
   .\backend\.venv\Scripts\python.exe -m pytest -v
   ```
 
----
-
-## 📚 Tài liệu chi tiết
-
-- [Kiến trúc hệ thống](docs/architecture.md)
-- [Hướng dẫn cài đặt Máy thật & Máy ảo VMware](docs/setup_host_and_vm.md)
-- [Báo cáo thực nghiệm Machine Learning (491 mẫu thực tế)](docs/experimental_report.md)
-- [Thiết kế an toàn & bảo mật hệ thống](docs/security_design.md)
